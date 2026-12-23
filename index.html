@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Brak prądu lub wody – Radomsko i powiat: planowane wyłączenia</title>
+<meta name="description" content="Planowane wyłączenia prądu i komunikaty wodociągów w Radomsku i powiecie. Sprawdź swoją ulicę i numer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f2038">
+<meta property="og:title" content="Brak prądu lub wody – Radomsko">
+<meta property="og:description" content="Planowane wyłączenia prądu i komunikaty wodociągów w Radomsku i powiecie. Sprawdź swoją ulicę i numer.">
+<meta property="og:image" content="https://awarie.radomskolastminute.pl/ikona-512.png">
+<meta property="og:url" content="https://awarie.radomskolastminute.pl/">
+<meta property="og:locale" content="pl_PL">
+<link rel="canonical" href="https://awarie.radomskolastminute.pl/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikona-180.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header><div class="sr"><img src="ikona.svg" width="52" height="52" alt=""><div><h1>Brak prądu lub wody</h1><p>Radomsko i powiat radomszczański</p></div></div></header>
+<nav aria-label="Zakładki"><button type="button" data-v="adres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1.500 1.500 0 0 1-1.500 1.500h-13A1.500 1.500 0 0 1 4 19ZM10 20v-6h4v6"/></svg>Mój adres</button><button type="button" data-v="prad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 13.500h6L10 21l8.500-11H13Z"/></svg>Prąd</button><button type="button" data-v="woda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6.500 6.800 6.500 11.500a6.500 6.500 0 0 1-13 0C5.500 9.800 12 3 12 3Z"/></svg>Woda</button><button type="button" data-v="pomoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.3-1 .8-1 1.700M12 16.800v.1"/></svg>Pomoc</button></nav>
+<main>
+  <noscript><p>Włącz JavaScript. Awaria prądu: 991. Awaria wody w Radomsku: 44 682 46 44.</p></noscript>
+  <section id="adres" hidden>
+    <form id="form" class="karta pola"><h2>Sprawdź swój adres</h2>
+      <label>Miejscowość<input id="m" list="lm" autocomplete="off" required value="Radomsko"></label><datalist id="lm"></datalist>
+      <div class="dwa"><label>Ulica<input id="u" list="lu" autocomplete="off"></label><label>Numer<input id="nr" autocomplete="off" inputmode="text"></label></div><datalist id="lu"></datalist>
+      <button class="kup">Sprawdź</button>
+    </form>
+    <div id="wynik" role="status"></div>
+    <div id="tel"></div>
+  </section>
+  <section id="prad" hidden></section>
+  <section id="woda" hidden></section>
+  <section id="pomoc" hidden>
+    <h2>Skąd są dane</h2>
+    <p><b>Prąd:</b> wykaz <a href="https://pgedystrybucja.pl/wylaczenia/planowane-wylaczenia" target="_blank" rel="noopener">PGE Dystrybucja</a>, pobierany przy każdym otwarciu.</p>
+    <p><b>Woda i ciepło:</b> aktualności <a href="https://www.pgk-radomsko.pl/" target="_blank" rel="noopener">PGK Radomsko</a>. Dotyczą miasta Radomska. W innych gminach zapytaj urząd gminy.</p>
+    <p class="uw">Nagłej awarii nikt nie zapowie. Brak wpisu nie oznacza, że prąd i woda na pewno będą.</p>
+    <p class="cicho">Aplikacja nieoficjalna, niezwiązana z PGE ani PGK. Twój adres zostaje w telefonie.</p>
+    <h2>Dodaj do ekranu telefonu</h2>
+    <p><b>Android (Chrome):</b> menu ⋮, potem „Zainstaluj aplikację” albo „Dodaj do ekranu głównego”.</p>
+    <p><b>iPhone (Safari):</b> „Udostępnij”, potem „Do ekranu początkowego”.</p>
+    <h2>Kontakt</h2>
+    <p><a href="mailto:kontakt@radomskolastminute.pl">kontakt@radomskolastminute.pl</a></p>
+    <p><a href="https://aplikacje.radomskolastminute.pl/">Wszystkie aplikacje Radomsko Last Minute</a></p>
+    <p><a href="https://buycoffee.to/kawadlalastminute" target="_blank" rel="noopener">Postaw kawę</a></p>
+  </section>
+</main>
+<script src="app.js?v=1"></script>
+</body>
+</html>
