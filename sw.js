@@ -1,5 +1,5 @@
 // Praca offline. Po każdej zmianie plików podnieś numer w CACHE i ?v= tutaj oraz w index.html.
-var CACHE = "awarie-v1";
+var CACHE = "awarie-v2";
 var PLIKI = ["./", "style.css?v=1", "app.js?v=1", "prad.json", "woda.json", "ulice.json", "manifest.webmanifest", "ikona.svg", "ikona-192.png",
   "font-poppins-latin-500.woff2", "font-poppins-latin-700.woff2", "font-poppins-latin-ext-500.woff2", "font-poppins-latin-ext-700.woff2"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(PLIKI); }).then(function () { return self.skipWaiting(); })); });
